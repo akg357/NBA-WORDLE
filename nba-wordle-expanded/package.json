@@ -1,8 +1,0 @@
-{
-    "private": true,
-    "scripts":
-    {
-        "dev": "python3 server.py",
-        "test": "node tests/game.test.cjs"
-    }
-}
