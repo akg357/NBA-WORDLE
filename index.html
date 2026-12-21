@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Guess the mystery NBA player in 8 tries. A new player every day.">
+    <title>NBA Wordle</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="players.js" defer></script>
+    <script src="logic.js" defer></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>NBA Wordle</h1>
+            <p>Guess the mystery player in 8 tries.</p>
+        </header>
+        <form id="guess-form" autocomplete="off">
+            <input id="player-input" type="search" placeholder="Type a player's name" aria-label="Player name" role="combobox" aria-autocomplete="list" aria-controls="suggestions" aria-expanded="false">
+            <div id="suggestions" role="listbox" hidden></div>
+        </form>
+        <p id="message" role="status" aria-live="polite"></p>
+        <section id="result" hidden></section>
+        <ol id="guesses" aria-label="Your guesses"></ol>
+        <p class="key"><span class="match">Match</span><span class="close">Close</span><span>↑ ↓ Answer is higher or lower</span></p>
+    </main>
+    <footer>Fan project, not affiliated with the NBA. Player data from ESPN.</footer>
+</body>
+</html>
